@@ -1,5 +1,3 @@
-## Instructions to Use the MIDI Message Configuration Code Editor
-
 1. **Configure the MIDI Messages:**
    - The interface allows you to configure MIDI messages for up to 8 banks, each containing 8 buttons.
    - Each button can send up to 5 different MIDI messages.
