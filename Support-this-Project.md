@@ -1,4 +1,4 @@
-## Support this Project
+# Support this Project
 
 This project was created by me, Gustavo Silveira, a.k.a. the Nerd Musician, for the community.
 
