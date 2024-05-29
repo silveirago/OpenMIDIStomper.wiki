@@ -1,5 +1,3 @@
-# How to Upload Your Presets
-
 ### Method 1: Using GitHub Issues
 
 1. **Go to the Issues Tab**: Navigate to the Issues tab of the repository.
