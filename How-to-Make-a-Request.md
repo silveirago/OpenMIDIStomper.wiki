@@ -1,4 +1,4 @@
-Welcome to the OpenMIDIStomper Requests Discussion page! This space is dedicated to collecting and discussing feature requests, improvements, and any other suggestions you might have for the project. Your input is invaluable in making _openMIDIStomper better for everyone.
+First, go to the Discussion page! This space is dedicated to collecting and discussing feature requests, improvements, and any other suggestions you might have for the project. Your input is invaluable in making _openMIDIStomper better for everyone.
 
 To make a request, please follow these steps:
 
